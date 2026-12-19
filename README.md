@@ -59,7 +59,3 @@ responsivePage/
 ├── img1.png
 └── img2.png
 ```
-
-## Assignment
-
-Created as part of the AveFold Software Engineer Practical Assignment.
