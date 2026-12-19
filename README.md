@@ -1,4 +1,6 @@
-# Personal Profile Card
+# Yeddula Venkata Sriram Reddy
+
+**Aspiring Software Engineer | B.Tech CSE, VIT-AP University**
 
 A responsive personal profile webpage built using HTML, CSS, and JavaScript as part of the AveFold Software Engineer Practical Assignment.
 
@@ -6,9 +8,9 @@ A responsive personal profile webpage built using HTML, CSS, and JavaScript as p
 
 - Responsive design for desktop, tablet, and mobile.
 - Light and dark theme toggle with saved preference.
-- Interactive skill selection with dynamic descriptions.
+- Interactive skill selection with dynamically displayed descriptions.
 - Profile section displaying education and CGPA.
-- Connect With Me section with GitHub, LinkedIn, and email links.
+- GitHub, LinkedIn, and email links.
 - Copy email functionality.
 
 ## Skills
@@ -29,14 +31,35 @@ A responsive personal profile webpage built using HTML, CSS, and JavaScript as p
 
 ### Dark Mode
 
-![Dark Mode](img1.png)
+![Dark Mode](https://github.com/Sriram1908/responsivePage/raw/main/img1.png)
 
 ### Light Mode
 
-![Light Mode](img2.png)
+![Light Mode](https://github.com/Sriram1908/responsivePage/raw/main/img2.png)
 
 ## Run Locally
 
-1. Clone the repository.
-2. Open `index.html` in your browser.
-3. Or use VS Code Live Server.
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/Sriram1908/responsivePage.git
+   ```
+
+2. Open the project folder.
+3. Open `index.html` in your browser.
+
+Alternatively, use the VS Code Live Server extension.
+
+## Project Structure
+
+```text
+responsivePage/
+├── index.html
+├── README.md
+├── img1.png
+└── img2.png
+```
+
+## Assignment
+
+Created as part of the AveFold Software Engineer Practical Assignment.
